@@ -1,0 +1,64 @@
+{
+  "item": {
+    "id": "979819094185",
+    "restype": "watchface",
+    "name": "涡流",
+    "description": "一圈圈金色细线绕着玻璃般的窗口打转，天气和时间留在涡流中心。",
+    "preview": [
+      "media/1-O66.png",
+      "media/2-O65.png",
+      "media/3-P62.png",
+      "media/4-P67.png",
+      "media/5-AOD.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "xianshengxingge",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.9",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65545
+    },
+    "xmrw5": {
+      "version": "1.0.9",
+      "file_name": "downloads/xmrw5.bin",
+      "versionCode": 65545
+    },
+    "xmb11": {
+      "version": "1.0.5",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65541
+    },
+    "xmb10p": {
+      "version": "1.0.5",
+      "file_name": "downloads/xmb10p.bin",
+      "versionCode": 65541
+    },
+    "xmrw6": {
+      "version": "1.0.4",
+      "file_name": "downloads/xmrw6.bin",
+      "versionCode": 65540
+    },
+    "xmws5": {
+      "version": "1.0.5",
+      "file_name": "downloads/xmws5.bin",
+      "versionCode": 65541
+    },
+    "xmb9p": {
+      "version": "1.0.3",
+      "file_name": "downloads/xmb9p.bin",
+      "versionCode": 65539
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
