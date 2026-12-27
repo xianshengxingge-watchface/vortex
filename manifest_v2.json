@@ -56,6 +56,16 @@
       "version": "1.0.3",
       "file_name": "downloads/xmb9p.bin",
       "versionCode": 65539
+    },
+    "xmb10nfc": {
+      "version": "1.0.9",
+      "file_name": "downloads/xmb10nfc.bin",
+      "versionCode": 65545
+    },
+    "xmb11nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/xmb11nfc.bin",
+      "versionCode": 65541
     }
   },
   "ext": {
